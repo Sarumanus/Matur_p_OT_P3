@@ -1,0 +1,4 @@
+requests>=2.28.0
+tronpy>=0.4.0
+# tronapi: optional fallback sender; pip install fails on Python 3.11+ Windows (pysha3 build).
+# If you need it on an older Python / Linux, try: pip install tronapi

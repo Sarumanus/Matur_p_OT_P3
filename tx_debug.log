@@ -1,0 +1,798 @@
+2026-03-05 20:47:49.285 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=100.000003
+2026-03-05 20:47:49.286 [TX-DBG] using balance_from_poll: 100.000003
+2026-03-05 20:47:49.286 [TX-DBG] amount_trx=99.500003 amount_sun=99500003 FEE_BUFFER_TRX=0.5
+2026-03-05 20:47:49.287 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 20:47:49.289 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TS4c5JAZaBSG... amount_sun=99500003
+2026-03-05 20:47:49.289 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 20:47:49.290 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 20:47:49.970 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 20:47:50.105 [TX-DBG] TronPy attempt 0 exception: ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:47:50.108 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 354, in _broadcast_via_tronpy
+    ret = txn.broadcast()
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 191, in broadcast
+    return TransactionRet(self._client.broadcast(self), client=self._client, method=self._method)
+                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 1109, in broadcast
+    self._handle_api_error(payload)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 632, in _handle_api_error
+    raise ValidationError(msg)
+tronpy.exceptions.ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+
+2026-03-05 20:47:50.108 [TX-DBG] TronPy attempt 1: building client...
+2026-03-05 20:47:50.109 [TX-DBG] TronPy attempt 1: transfer→fee_limit→build→sign...
+2026-03-05 20:47:50.744 [TX-DBG] TronPy attempt 1: broadcasting...
+2026-03-05 20:47:50.791 [TX-DBG] TronPy attempt 1 exception: ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:47:50.792 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 354, in _broadcast_via_tronpy
+    ret = txn.broadcast()
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 191, in broadcast
+    return TransactionRet(self._client.broadcast(self), client=self._client, method=self._method)
+                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 1109, in broadcast
+    self._handle_api_error(payload)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 632, in _handle_api_error
+    raise ValidationError(msg)
+tronpy.exceptions.ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+
+2026-03-05 20:47:50.793 [TX-DBG] TronPy attempt 2: building client...
+2026-03-05 20:47:50.793 [TX-DBG] TronPy attempt 2: transfer→fee_limit→build→sign...
+2026-03-05 20:47:51.497 [TX-DBG] TronPy attempt 2: broadcasting...
+2026-03-05 20:47:51.620 [TX-DBG] TronPy attempt 2 exception: ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:47:51.621 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 354, in _broadcast_via_tronpy
+    ret = txn.broadcast()
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 191, in broadcast
+    return TransactionRet(self._client.broadcast(self), client=self._client, method=self._method)
+                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 1109, in broadcast
+    self._handle_api_error(payload)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 632, in _handle_api_error
+    raise ValidationError(msg)
+tronpy.exceptions.ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+
+2026-03-05 20:47:51.621 [TX-DBG] TronPy: all attempts failed
+2026-03-05 20:47:51.621 [TX-DBG] step 1 failed: TronPy; trying tronapi
+2026-03-05 20:47:51.622 [TX-DBG] step 2: trying tronapi (private_key_hex present)
+2026-03-05 20:47:51.622 [TX-DBG] tronapi: importing Tron...
+2026-03-05 20:47:51.622 [TX-DBG] tronapi: ImportError No module named 'tronapi'
+2026-03-05 20:47:51.623 [TX-DBG] step 2 failed: tronapi; trying hex-style
+2026-03-05 20:47:51.623 [TX-DBG] step 3: trying hex-style create (hex addresses, no visible)
+2026-03-05 20:47:51.623 [TX-DBG] hex-style: converting addresses to hex...
+2026-03-05 20:47:51.624 [TX-DBG] hex-style: hex_from=415b94d5a7bff1a82b95... hex_to=41b0875a4f65a0cfc91e...
+2026-03-05 20:47:51.624 [TX-DBG] hex-style: 3 key(s), amount_sun=99500003
+2026-03-05 20:47:51.624 [TX-DBG] hex-style attempt 0: POST createtransaction...
+2026-03-05 20:47:52.025 [TX-DBG] hex-style attempt 0: create status=200 body={"Error":"class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient."}
+
+2026-03-05 20:47:52.026 [TX-DBG] hex-style attempt 0: create API error: class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:47:52.027 [TX-DBG] hex-style attempt 1: POST createtransaction...
+2026-03-05 20:47:52.357 [TX-DBG] hex-style attempt 1: create status=200 body={"Error":"class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient."}
+
+2026-03-05 20:47:52.359 [TX-DBG] hex-style attempt 1: create API error: class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:47:52.359 [TX-DBG] hex-style attempt 2: POST createtransaction...
+2026-03-05 20:47:52.682 [TX-DBG] hex-style attempt 2: create status=200 body={"Error":"class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient."}
+
+2026-03-05 20:47:52.683 [TX-DBG] hex-style attempt 2: create API error: class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:47:52.683 [TX-DBG] hex-style: all attempts failed
+2026-03-05 20:47:52.684 [TX-DBG] step 3 failed: hex-style; trying drainer-style
+2026-03-05 20:47:52.685 [TX-DBG] step 4: trying drainer-style (base58 visible=True)
+2026-03-05 20:47:52.685 [TX-DBG] drainer attempt 0: create_url=https://api.trongrid.io/v1/wallet/createtransaction{address}...
+2026-03-05 20:47:53.030 [TX-DBG] drainer create response: status=405 body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-03-05 20:47:53.030 [TX-DBG] drainer attempt 1: create_url=https://api.trongrid.io/v1/wallet/createtransaction{address}...
+2026-03-05 20:47:53.353 [TX-DBG] drainer create response: status=405 body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-03-05 20:47:53.354 [TX-DBG] drainer attempt 2: create_url=https://api.trongrid.io/v1/wallet/createtransaction{address}...
+2026-03-05 20:47:53.673 [TX-DBG] drainer create response: status=405 body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-03-05 20:47:53.673 [TX-DBG] EXIT all failed: [TX FAILED] All methods failed (TronPy + tronapi + hex-style + drainer) — CREATE HTTP 405
+2026-03-05 20:48:05.637 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=100.000003
+2026-03-05 20:48:05.637 [TX-DBG] using balance_from_poll: 100.000003
+2026-03-05 20:48:05.638 [TX-DBG] amount_trx=99.500003 amount_sun=99500003 FEE_BUFFER_TRX=0.5
+2026-03-05 20:48:05.638 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 20:48:05.639 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TS4c5JAZaBSG... amount_sun=99500003
+2026-03-05 20:48:05.639 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 20:48:05.640 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 20:48:06.041 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 20:48:06.088 [TX-DBG] TronPy attempt 0 exception: ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:48:06.088 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 354, in _broadcast_via_tronpy
+    ret = txn.broadcast()
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 191, in broadcast
+    return TransactionRet(self._client.broadcast(self), client=self._client, method=self._method)
+                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 1109, in broadcast
+    self._handle_api_error(payload)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 632, in _handle_api_error
+    raise ValidationError(msg)
+tronpy.exceptions.ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+
+2026-03-05 20:48:06.089 [TX-DBG] TronPy attempt 1: building client...
+2026-03-05 20:48:06.089 [TX-DBG] TronPy attempt 1: transfer→fee_limit→build→sign...
+2026-03-05 20:48:06.447 [TX-DBG] TronPy attempt 1: broadcasting...
+2026-03-05 20:48:06.495 [TX-DBG] TronPy attempt 1 exception: ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:48:06.496 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 354, in _broadcast_via_tronpy
+    ret = txn.broadcast()
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 191, in broadcast
+    return TransactionRet(self._client.broadcast(self), client=self._client, method=self._method)
+                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 1109, in broadcast
+    self._handle_api_error(payload)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 632, in _handle_api_error
+    raise ValidationError(msg)
+tronpy.exceptions.ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+
+2026-03-05 20:48:06.497 [TX-DBG] TronPy attempt 2: building client...
+2026-03-05 20:48:06.497 [TX-DBG] TronPy attempt 2: transfer→fee_limit→build→sign...
+2026-03-05 20:48:06.882 [TX-DBG] TronPy attempt 2: broadcasting...
+2026-03-05 20:48:06.929 [TX-DBG] TronPy attempt 2 exception: ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:48:06.930 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 354, in _broadcast_via_tronpy
+    ret = txn.broadcast()
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 191, in broadcast
+    return TransactionRet(self._client.broadcast(self), client=self._client, method=self._method)
+                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 1109, in broadcast
+    self._handle_api_error(payload)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\site-packages\tronpy\tron.py", line 632, in _handle_api_error
+    raise ValidationError(msg)
+tronpy.exceptions.ValidationError: Contract validate error : Validate TransferContract error, balance is not sufficient.
+
+2026-03-05 20:48:06.930 [TX-DBG] TronPy: all attempts failed
+2026-03-05 20:48:06.930 [TX-DBG] step 1 failed: TronPy; trying tronapi
+2026-03-05 20:48:06.931 [TX-DBG] step 2: trying tronapi (private_key_hex present)
+2026-03-05 20:48:06.931 [TX-DBG] tronapi: importing Tron...
+2026-03-05 20:48:06.931 [TX-DBG] tronapi: ImportError No module named 'tronapi'
+2026-03-05 20:48:06.931 [TX-DBG] step 2 failed: tronapi; trying hex-style
+2026-03-05 20:48:06.932 [TX-DBG] step 3: trying hex-style create (hex addresses, no visible)
+2026-03-05 20:48:06.932 [TX-DBG] hex-style: converting addresses to hex...
+2026-03-05 20:48:06.933 [TX-DBG] hex-style: hex_from=415b94d5a7bff1a82b95... hex_to=41b0875a4f65a0cfc91e...
+2026-03-05 20:48:06.933 [TX-DBG] hex-style: 3 key(s), amount_sun=99500003
+2026-03-05 20:48:06.933 [TX-DBG] hex-style attempt 0: POST createtransaction...
+2026-03-05 20:48:07.241 [TX-DBG] hex-style attempt 0: create status=200 body={"Error":"class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient."}
+
+2026-03-05 20:48:07.241 [TX-DBG] hex-style attempt 0: create API error: class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:48:07.241 [TX-DBG] hex-style attempt 1: POST createtransaction...
+2026-03-05 20:48:07.545 [TX-DBG] hex-style attempt 1: create status=200 body={"Error":"class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient."}
+
+2026-03-05 20:48:07.546 [TX-DBG] hex-style attempt 1: create API error: class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:48:07.546 [TX-DBG] hex-style attempt 2: POST createtransaction...
+2026-03-05 20:48:07.844 [TX-DBG] hex-style attempt 2: create status=200 body={"Error":"class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient."}
+
+2026-03-05 20:48:07.845 [TX-DBG] hex-style attempt 2: create API error: class org.tron.core.exception.ContractValidateException : Validate TransferContract error, balance is not sufficient.
+2026-03-05 20:48:07.846 [TX-DBG] hex-style: all attempts failed
+2026-03-05 20:48:07.848 [TX-DBG] step 3 failed: hex-style; trying drainer-style
+2026-03-05 20:48:07.848 [TX-DBG] step 4: trying drainer-style (base58 visible=True)
+2026-03-05 20:48:07.848 [TX-DBG] drainer attempt 0: create_url=https://api.trongrid.io/v1/wallet/createtransaction{address}...
+2026-03-05 20:48:08.145 [TX-DBG] drainer create response: status=405 body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-03-05 20:48:08.146 [TX-DBG] drainer attempt 1: create_url=https://api.trongrid.io/v1/wallet/createtransaction{address}...
+2026-03-05 20:48:08.450 [TX-DBG] drainer create response: status=405 body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-03-05 20:48:08.451 [TX-DBG] drainer attempt 2: create_url=https://api.trongrid.io/v1/wallet/createtransaction{address}...
+2026-03-05 20:48:08.732 [TX-DBG] drainer create response: status=405 body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-03-05 20:48:08.733 [TX-DBG] EXIT all failed: [TX FAILED] All methods failed (TronPy + tronapi + hex-style + drainer) — CREATE HTTP 405
+2026-03-05 20:50:07.013 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=100.000003
+2026-03-05 20:50:07.014 [TX-DBG] using balance_from_poll: 100.000003
+2026-03-05 20:50:07.015 [TX-DBG] amount_trx=98.000003 amount_sun=98000003 FEE_BUFFER_TRX=2
+2026-03-05 20:50:07.016 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 20:50:07.017 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TS4c5JAZaBSG... amount_sun=98000003
+2026-03-05 20:50:07.018 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 20:50:07.019 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 20:50:07.489 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 20:50:07.544 [TX-DBG] TronPy SUCCESS
+2026-03-05 20:50:11.312 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.9
+2026-03-05 20:50:11.313 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 20:50:11.313 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:16.702 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.9
+2026-03-05 20:50:16.702 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 20:50:16.702 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:22.281 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.9
+2026-03-05 20:50:22.282 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 20:50:22.282 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:28.403 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.9
+2026-03-05 20:50:28.404 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 20:50:28.404 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:33.961 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.9
+2026-03-05 20:50:33.962 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 20:50:33.963 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:39.912 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.9
+2026-03-05 20:50:39.912 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 20:50:39.913 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:46.454 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 20:50:46.454 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 20:50:46.455 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 20:50:54.161 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 20:50:54.161 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 20:50:54.162 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:11:24.188 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:11:24.188 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:11:24.189 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:11:47.413 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:11:47.414 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:11:47.414 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:11:52.785 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:11:52.785 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:11:52.785 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:11:58.231 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:11:58.232 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:11:58.232 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:10.443 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:12:10.443 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:12:10.444 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:16.017 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:12:16.017 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:12:16.018 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:16.377 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=96.900003
+2026-03-05 21:12:16.377 [TX-DBG] using balance_from_poll: 96.900003
+2026-03-05 21:12:16.378 [TX-DBG] amount_trx=94.900003 amount_sun=94900003 FEE_BUFFER_TRX=2
+2026-03-05 21:12:16.379 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:12:16.379 [TX-DBG] TronPy: 3 key(s), from=TBEmpxThB1Ai... to=TJ6VxrF4egMz... amount_sun=94900003
+2026-03-05 21:12:16.379 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:12:16.379 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:12:16.768 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:12:16.813 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:12:31.179 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.9
+2026-03-05 21:12:31.180 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 21:12:31.182 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:33.464 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:12:33.464 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:12:33.465 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:39.126 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:12:39.127 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:12:39.127 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:39.522 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.9
+2026-03-05 21:12:39.523 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 21:12:39.524 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:44.938 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.9
+2026-03-05 21:12:44.938 [TX-DBG] using balance_from_poll: 0.9
+2026-03-05 21:12:44.939 [TX-DBG] EXIT early: balance 0.9 <= FEE_BUFFER_TRX 2
+2026-03-05 21:12:56.714 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:12:56.714 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:12:56.714 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:03.071 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:13:03.071 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:03.072 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:09.759 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:13:09.759 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:09.760 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:16.667 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:13:16.668 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:16.668 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:22.134 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:13:22.135 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:22.135 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:22.454 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:13:22.454 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:22.455 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:27.863 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:13:27.864 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:27.864 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:13:45.430 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:13:45.431 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:13:45.431 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:21:04.896 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:21:04.897 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:21:04.897 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:21:05.407 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:21:05.408 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:21:05.408 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:21:12.178 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:21:12.179 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:21:12.179 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:21:12.551 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=0.900001
+2026-03-05 21:21:12.552 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:21:12.552 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:21:19.470 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:21:19.471 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:21:19.471 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:21:25.405 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=0.900001
+2026-03-05 21:21:25.406 [TX-DBG] using balance_from_poll: 0.900001
+2026-03-05 21:21:25.406 [TX-DBG] EXIT early: balance 0.900001 <= FEE_BUFFER_TRX 2
+2026-03-05 21:22:44.121 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=95.800004
+2026-03-05 21:22:44.121 [TX-DBG] using balance_from_poll: 95.800004
+2026-03-05 21:22:44.122 [TX-DBG] amount_trx=93.800004 amount_sun=93800004 FEE_BUFFER_TRX=2
+2026-03-05 21:22:44.123 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:22:44.124 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TJ6VxrF4egMz... amount_sun=93800004
+2026-03-05 21:22:44.124 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:22:44.125 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:22:44.637 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:22:44.736 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:23:05.225 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:23:05.226 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:23:05.226 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:23:12.265 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:23:12.266 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:23:12.266 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:23:19.962 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:23:19.963 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:23:19.963 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:23:25.339 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:23:25.339 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:23:25.340 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:23:32.109 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:23:32.110 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:23:32.110 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:36:24.169 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:36:24.170 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:36:24.171 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:36:30.379 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:36:30.379 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:36:30.380 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:36:35.933 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:36:35.934 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:36:35.935 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:36:47.386 [TX-DBG] ENTER send_all_trx from=TEP1rTfoHA6DuScqjrzz6qzvnV7y9mtiZd to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=92.700005
+2026-03-05 21:36:47.387 [TX-DBG] using balance_from_poll: 92.700005
+2026-03-05 21:36:47.387 [TX-DBG] amount_trx=90.700005 amount_sun=90700005 FEE_BUFFER_TRX=2
+2026-03-05 21:36:47.388 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:36:47.389 [TX-DBG] TronPy: 3 key(s), from=TEP1rTfoHA6D... to=TJ6VxrF4egMz... amount_sun=90700005
+2026-03-05 21:36:47.389 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:36:47.390 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:36:47.827 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:36:47.877 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:36:54.403 [TX-DBG] ENTER send_all_trx from=TEP1rTfoHA6DuScqjrzz6qzvnV7y9mtiZd to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:36:54.403 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:36:54.404 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:01.214 [TX-DBG] ENTER send_all_trx from=TEP1rTfoHA6DuScqjrzz6qzvnV7y9mtiZd to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:01.215 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:01.216 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:01.564 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:01.565 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:01.565 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:07.200 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:07.201 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:07.201 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:13.233 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:37:13.234 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:13.235 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:19.453 [TX-DBG] ENTER send_all_trx from=TEP1rTfoHA6DuScqjrzz6qzvnV7y9mtiZd to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:19.454 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:19.454 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:25.131 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:25.132 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:25.132 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:31.104 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:37:31.105 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:31.105 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:42.763 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:42.763 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:42.764 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:37:48.387 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:37:48.387 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:37:48.388 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:38:06.351 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:38:06.351 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:38:06.352 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:38:11.946 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:38:11.948 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:38:11.949 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:42:23.023 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 21:42:23.023 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:42:23.023 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:42:34.992 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 21:42:34.992 [TX-DBG] using balance_from_poll: 2
+2026-03-05 21:42:34.993 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 21:42:41.255 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=92.700007
+2026-03-05 21:42:41.255 [TX-DBG] using balance_from_poll: 92.700007
+2026-03-05 21:42:41.255 [TX-DBG] amount_trx=90.700007 amount_sun=90700007 FEE_BUFFER_TRX=2
+2026-03-05 21:42:41.256 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:42:41.256 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TJ6VxrF4egMz... amount_sun=90700007
+2026-03-05 21:42:41.256 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:42:41.257 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:42:41.665 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:42:41.711 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:42:48.404 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:42:48.405 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:42:48.405 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:43:00.363 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:43:00.364 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:43:00.364 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:43:06.423 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:43:06.424 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:43:06.424 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:43:24.586 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=92.148008
+2026-03-05 21:43:24.587 [TX-DBG] using balance_from_poll: 92.148008
+2026-03-05 21:43:24.587 [TX-DBG] amount_trx=90.148008 amount_sun=90148008 FEE_BUFFER_TRX=2
+2026-03-05 21:43:24.588 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:43:24.588 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TJ6VxrF4egMz... amount_sun=90148008
+2026-03-05 21:43:24.589 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:43:24.589 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:43:24.969 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:43:25.013 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:43:31.277 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:43:31.277 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:43:31.278 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:43:44.205 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:43:44.207 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:43:44.207 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:43:50.390 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:43:50.390 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:43:50.390 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:43:55.883 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:43:55.883 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:43:55.884 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:44:01.487 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:44:01.487 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:44:01.488 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:44:06.947 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=61.726
+2026-03-05 21:44:06.947 [TX-DBG] using balance_from_poll: 61.726
+2026-03-05 21:44:06.948 [TX-DBG] amount_trx=59.726 amount_sun=59726000 FEE_BUFFER_TRX=2
+2026-03-05 21:44:06.949 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:44:06.949 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TS4c5JAZaBSG... amount_sun=59726000
+2026-03-05 21:44:06.949 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:44:06.950 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:44:07.386 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:44:07.560 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:44:19.965 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=61.726
+2026-03-05 21:44:19.966 [TX-DBG] using balance_from_poll: 61.726
+2026-03-05 21:44:19.967 [TX-DBG] amount_trx=59.726 amount_sun=59726000 FEE_BUFFER_TRX=2
+2026-03-05 21:44:19.968 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:44:19.968 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TS4c5JAZaBSG... amount_sun=59726000
+2026-03-05 21:44:19.969 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:44:19.970 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:44:20.489 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:44:20.545 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:44:27.598 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:44:27.599 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:44:27.599 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:44:40.335 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:44:40.336 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:44:40.336 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:44:46.250 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:44:46.250 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:44:46.251 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:44:52.140 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:44:52.140 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:44:52.140 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:58:23.775 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:58:23.776 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:58:23.777 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:58:29.438 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:58:29.438 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:58:29.438 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:58:34.886 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:58:34.887 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:58:34.887 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:58:40.305 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:58:40.305 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:58:40.305 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:58:52.067 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=121.178
+2026-03-05 21:58:52.067 [TX-DBG] using balance_from_poll: 121.178
+2026-03-05 21:58:52.067 [TX-DBG] amount_trx=119.178 amount_sun=119178000 FEE_BUFFER_TRX=2
+2026-03-05 21:58:52.067 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 21:58:52.068 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TS4c5JAZaBSG... amount_sun=119178000
+2026-03-05 21:58:52.068 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:58:52.068 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:58:52.639 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 21:58:52.746 [TX-DBG] TronPy SUCCESS
+2026-03-05 21:59:09.412 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 21:59:09.413 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:59:09.413 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:59:26.801 [TX-DBG] TronPy: 3 key(s), from=TS4c5JAZaBSG... to=TTvfgXphcZUq... amount_sun=58489000
+2026-03-05 21:59:26.801 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 21:59:26.801 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 21:59:26.802 [TX-DBG] TronPy attempt 0 exception: UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+2026-03-05 21:59:26.803 [TX-DBG] Traceback (most recent call last):
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 360, in _broadcast_via_tronpy
+    _tx_debug(f"TronPy attempt {ki}: transfer→fee_limit→build→sign...", on_log)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aleks\Documents\SSD Backup\Programms\Maturita_Prace\bot_core.py", line 32, in _tx_debug
+    print(line, flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aleks\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+
+2026-03-05 21:59:37.143 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:59:37.144 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:59:37.145 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:59:43.645 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:59:43.645 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:59:43.646 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 21:59:58.825 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 21:59:58.825 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 21:59:58.826 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:04.520 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:00:04.521 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:04.521 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:10.066 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:00:10.066 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:10.066 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:16.092 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:00:16.094 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:16.095 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:22.096 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:00:22.097 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:22.097 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:28.507 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:00:28.508 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:28.509 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:34.642 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:00:34.642 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:34.642 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:40.605 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:00:40.606 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:40.606 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:46.105 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:00:46.105 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:46.106 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:00:52.176 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:00:52.176 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:00:52.177 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:01:09.254 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:01:09.254 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:01:09.255 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:01:15.018 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:01:15.019 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:01:15.019 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:01:17.945 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:01:17.945 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:01:17.946 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:01:30.987 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:01:30.988 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:01:30.990 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:01:37.605 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:01:37.606 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:01:37.607 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:01:43.549 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:01:43.550 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:01:43.550 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:16:43.022 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:16:43.023 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:16:43.023 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:16:55.457 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:16:55.457 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:16:55.458 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:17:01.118 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:17:01.118 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:17:01.119 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:17:07.439 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=90.774009
+2026-03-05 22:17:07.440 [TX-DBG] using balance_from_poll: 90.774009
+2026-03-05 22:17:07.440 [TX-DBG] amount_trx=88.774009 amount_sun=88774009 FEE_BUFFER_TRX=2
+2026-03-05 22:17:07.441 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 22:17:07.441 [TX-DBG] TronPy: 3 key(s), from=TBEmpxThB1Ai... to=TS4c5JAZaBSG... amount_sun=88774009
+2026-03-05 22:17:07.441 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 22:17:07.442 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 22:17:08.081 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 22:17:08.126 [TX-DBG] TronPy SUCCESS
+2026-03-05 22:17:15.345 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-05 22:17:15.346 [TX-DBG] using balance_from_poll: 2
+2026-03-05 22:17:15.347 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 22:17:16.118 [TX-DBG] TronPy: 3 key(s), from=TS4c5JAZaBSG... to=TWt9yGivtRNj... amount_sun=102876005
+2026-03-05 22:17:16.119 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 22:17:16.120 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 22:17:16.560 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 22:17:16.621 [TX-DBG] TronPy: 3 key(s), from=TS4c5JAZaBSG... to=TTvfgXphcZUq... amount_sun=102876006
+2026-03-05 22:17:16.621 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 22:17:16.622 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 22:17:17.046 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 22:17:26.828 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:17:26.829 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:17:26.829 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:17:44.096 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 22:17:44.097 [TX-DBG] using balance_from_poll: 2
+2026-03-05 22:17:44.097 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 22:17:50.036 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2.000001
+2026-03-05 22:17:50.037 [TX-DBG] using balance_from_poll: 2.000001
+2026-03-05 22:17:50.037 [TX-DBG] amount_trx=0.000001 amount_sun=1 FEE_BUFFER_TRX=2
+2026-03-05 22:17:50.037 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-05 22:17:50.038 [TX-DBG] TronPy: 3 key(s), from=TBEmpxThB1Ai... to=TJ6VxrF4egMz... amount_sun=1
+2026-03-05 22:17:50.038 [TX-DBG] TronPy attempt 0: building client...
+2026-03-05 22:17:50.038 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-05 22:17:50.496 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-05 22:17:50.603 [TX-DBG] TronPy SUCCESS
+2026-03-05 22:17:51.464 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:17:51.465 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:17:51.465 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:18:05.744 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-05 22:18:05.744 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:18:05.745 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-05 22:18:15.618 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-05 22:18:15.618 [TX-DBG] using balance_from_poll: 2
+2026-03-05 22:18:15.619 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-05 22:18:22.152 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-05 22:18:22.152 [TX-DBG] using balance_from_poll: 1.726
+2026-03-05 22:18:22.152 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:25.517 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-11 07:18:25.518 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:18:25.519 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:26.125 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:18:26.127 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:18:26.127 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:31.934 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:18:31.935 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:18:31.935 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:38.172 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-11 07:18:38.173 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:18:38.174 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:43.696 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:18:43.696 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:18:43.697 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:44.027 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:18:44.028 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:18:44.029 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:49.624 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:18:49.625 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:18:49.625 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:18:55.876 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-11 07:18:55.877 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:18:55.877 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:01.311 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-11 07:19:01.312 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:01.313 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:06.838 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:19:06.839 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:06.840 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:07.164 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:19:07.164 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:19:07.164 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:12.657 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:19:12.658 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:19:12.659 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:19.181 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:19:19.181 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:19.182 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:24.815 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:19:24.816 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:24.817 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:25.154 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:19:25.156 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:19:25.157 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:30.641 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-11 07:19:30.641 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:30.642 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:31.069 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:19:31.069 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:19:31.070 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:36.536 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:19:36.536 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:19:36.537 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:42.859 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:19:42.860 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:42.860 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:48.365 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:19:48.366 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:48.366 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:54.051 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=1.726
+2026-03-11 07:19:54.052 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:54.052 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:19:59.555 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=1.726
+2026-03-11 07:19:59.556 [TX-DBG] using balance_from_poll: 1.726
+2026-03-11 07:19:59.556 [TX-DBG] EXIT early: balance 1.726 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:00.017 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:20:00.018 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:00.018 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:05.509 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:20:05.509 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:05.510 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:11.040 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:20:11.041 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:11.041 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:16.477 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:20:16.478 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:16.478 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:22.938 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=31.726007
+2026-03-11 07:20:22.939 [TX-DBG] using balance_from_poll: 31.726007
+2026-03-11 07:20:22.940 [TX-DBG] amount_trx=29.726007 amount_sun=29726007 FEE_BUFFER_TRX=2
+2026-03-11 07:20:22.941 [TX-DBG] step 1: trying TronPy (transfer→build→sign→broadcast)
+2026-03-11 07:20:22.941 [TX-DBG] TronPy: 3 key(s), from=TJKSnixb5mYZ... to=TJ6VxrF4egMz... amount_sun=29726007
+2026-03-11 07:20:22.942 [TX-DBG] TronPy attempt 0: building client...
+2026-03-11 07:20:22.942 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-11 07:20:23.400 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-11 07:20:23.548 [TX-DBG] TronPy SUCCESS
+2026-03-11 07:20:23.911 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:20:23.912 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:23.913 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:30.098 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:20:30.099 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:30.100 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:35.927 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:20:35.928 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:35.929 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:42.072 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:20:42.072 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:42.072 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:47.809 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:20:47.811 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:47.811 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:20:48.413 [TX-DBG] TronPy: 3 key(s), from=TJ6VxrF4egMz... to=TBExvTZiAHsj... amount_sun=27730009
+2026-03-11 07:20:48.414 [TX-DBG] TronPy attempt 0: building client...
+2026-03-11 07:20:48.417 [TX-DBG] TronPy attempt 0: transfer→fee_limit→build→sign...
+2026-03-11 07:20:48.849 [TX-DBG] TronPy attempt 0: broadcasting...
+2026-03-11 07:20:55.054 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:20:55.056 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:20:55.056 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:08.943 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:08.943 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:08.944 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:09.311 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:09.311 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:09.312 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:14.916 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:14.917 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:14.917 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:20.388 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:20.389 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:20.389 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:25.942 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:21:25.943 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:25.943 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:31.529 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:31.531 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:31.531 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:37.395 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:21:37.396 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:37.396 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:42.983 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:42.983 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:42.984 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:48.753 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:48.753 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:48.754 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:49.162 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:49.163 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:49.163 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:21:54.798 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:21:54.799 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:21:54.800 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:22:01.020 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:22:01.021 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:22:01.022 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:22:06.431 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:22:06.432 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:22:06.432 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:22:12.233 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:22:12.234 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:22:12.235 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:22:17.991 [TX-DBG] ENTER send_all_trx from=TBEmpxThB1AimmisK6oicrRCDkWWw17E81 to=TJ6VxrF4egMz2x8ry8vkEP3xRH5PstVYqp balance_from_poll=2
+2026-03-11 07:22:17.992 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:22:17.992 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2
+2026-03-11 07:22:24.124 [TX-DBG] ENTER send_all_trx from=TJKSnixb5mYZbwxJsMekvxHwY4z9dep62T to=TS4c5JAZaBSGMHURc6NC4CWgSjUfA9kHHs balance_from_poll=2
+2026-03-11 07:22:24.125 [TX-DBG] using balance_from_poll: 2
+2026-03-11 07:22:24.125 [TX-DBG] EXIT early: balance 2 <= FEE_BUFFER_TRX 2

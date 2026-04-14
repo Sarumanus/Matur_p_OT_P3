@@ -1,0 +1,6 @@
+# Copy to python_path.txt. Only the path line below (no #) is required; comment lines are ignored.
+# Run in PowerShell:  where.exe python
+# Prefer:  ...\AppData\Local\Programs\Python\Python311\python.exe
+# Avoid missing installs:  ...\pythoncore-3.14-64\python.exe
+
+C:\Users\YOUR_NAME\AppData\Local\Programs\Python\Python311\python.exe
